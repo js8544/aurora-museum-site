@@ -16,3 +16,12 @@ python3 -m http.server 8000
 ```
 
 Then open `http://127.0.0.1:8000`.
+
+## Railway deployment
+This repo can be deployed to Railway as a Dockerized static site.
+
+### Files added for Railway
+- `Dockerfile` — builds an Nginx container for the static site
+- `nginx.conf` — serves the site and exposes `/health`
+- `.dockerignore` — keeps deploy uploads minimal
+
